@@ -19,13 +19,13 @@ public class Second {
 	        PageFactory.initElements(dr, this);
 	    }
 	    
-	    public void clickwatchh() {
+	    public void clickwatch() {
 	    	dr.findElement(By.xpath("//div[@cel_widget_id='MAIN-SEARCH_RESULTS-4']//div[@class='s-image-padding']")).click();
 	    }
-	    public void clickshoee() {
+	    public void clickshoe() {
 	    	dr.findElement(By.xpath("//div[@cel_widget_id='MAIN-SEARCH_RESULTS-3']//div[@class='s-image-padding']")).click();
 	    }
-	    public void clicklaptopp() {
+	    public void clicklaptop() {
 	    	dr.findElement(By.xpath("//div[@cel_widget_id='MAIN-SEARCH_RESULTS-3']//div[@class='aok-relative']")).click();
 	    }
 

@@ -8,8 +8,11 @@ import io.cucumber.java.Before;
 
 public class Hooks {
 static WebDriver dr;
+
 	@Before
 public void launch() {
+		
+		
   System.out.println("in before hooks");
 }
 @After

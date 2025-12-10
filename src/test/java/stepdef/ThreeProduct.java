@@ -30,13 +30,13 @@ public class ThreeProduct {
 	public void assert_the_by_productid(String string) {
 			if(string.equals("watches")) {
 				
-				s.clickwatchh();
+				s.clickwatch();
 		    }
 		    else if(string.equals("shoes")){
-		    	s.clickshoee();
+		    	s.clickshoe();
 		    }
 		    else if(string.equals("laptop")){
-		    	s.clicklaptopp();
+		    	s.clicklaptop();
 		    }
 		}
 
@@ -44,5 +44,6 @@ public class ThreeProduct {
 	public void validate_it_with_productname() {
 	    String str=s.getProductName();
 	    assertEquals(str, dr.findElement(By.xpath("//span[@id='productTitle']")).getText());
+	    dr.quit();
 	}
 }
